@@ -1,0 +1,1 @@
+I learned how Agile teams use velocity to measure progress and practiced essential git commands.
